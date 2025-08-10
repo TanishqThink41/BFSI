@@ -1,0 +1,81 @@
+import { Toaster as PowerPointToaster } from "@/components/powerpoint/ui/toaster";
+import { Toaster as Sonner } from "@/components/powerpoint/ui/sonner";
+import { TooltipProvider } from "@/components/powerpoint/ui/tooltip";
+import { QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { AuthProvider } from "@/hooks/use-auth";
+import { ProtectedRoute } from "@/lib/protected-route";
+import { queryClient } from "@/lib/queryClient";
+import PresentationPage from "@/pages/Presentation"
+// import PowerPoint from "@/pages/PowerPoint";
+import NotFound from "@/pages/NotFound";
+import DashboardCanvas from "@/pages/DashboardCanvas";
+import AuthPage from "@/pages/auth-page";
+import Dashboard from "@/pages/dashboard";
+import { Toaster as GeneralToaster } from "@/components/ui/toaster";
+import { Presentation } from "lucide-react";
+import { SlideProvider } from "./context/slide-context";
+import { GoogleOAuthProvider } from '@react-oauth/google';
+import Setup from "@/pages/Setup";
+
+const App = () => (
+  <QueryClientProvider client={queryClient}>
+    <GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID}>
+      <AuthProvider>
+        <TooltipProvider>
+          <SlideProvider>
+            <PowerPointToaster />
+            <Sonner position="top-right" />
+            <GeneralToaster />
+            <BrowserRouter>
+              <Routes>
+                {/* Public */}
+                <Route path="/auth" element={<AuthPage />} />
+                
+                {/* Protected */}
+                <Route
+                  path="/dashboard"
+                  element={
+                    <ProtectedRoute>
+                      <Dashboard />
+                    </ProtectedRoute>
+                  }
+                />
+                <Route
+                  path="/workflow"
+                  element={
+                    <ProtectedRoute>
+                      <DashboardCanvas />
+                    </ProtectedRoute>
+                  }
+                />
+                <Route
+                  path="/dashboard/setup"
+                  element={
+                    <ProtectedRoute>
+                      <Setup />
+                    </ProtectedRoute>
+                  }
+                />
+                <Route
+                  path="/presentation"
+                  element={
+                    <ProtectedRoute>
+                      <PresentationPage />
+                    </ProtectedRoute>
+                  }
+                />
+                
+                {/* Redirect & 404 */}
+                <Route path="/" element={<Navigate to="/dashboard" />} />
+                <Route path="*" element={<NotFound />} />
+              </Routes>
+            </BrowserRouter>
+          </SlideProvider>
+        </TooltipProvider>
+      </AuthProvider>
+    </GoogleOAuthProvider>
+  </QueryClientProvider>
+);
+
+export default App;

@@ -1,0 +1,139 @@
+[
+  {
+    "title": "Active Employees with Departure Dates",
+    "subtitle": "Employees who are leaving soon",
+    "content": "This visualization highlights employees with upcoming departure dates and an active employment status.",
+    "table": [
+      {
+        "Employee Number": 1001,
+        "Employee Master Data_Date of Birth": "1975-09-29",
+        "Employee Master Data_Date of Departure": "2024-11-29",
+        "Employee Master Data_Employee Name": "Lindsey Paul"
+      },
+      {
+        "Employee Number": 1003,
+        "Employee Master Data_Date of Birth": "1966-01-11",
+        "Employee Master Data_Date of Departure": "2025-03-04",
+        "Employee Master Data_Employee Name": "Laurie Martinez"
+      },
+      {
+        "Employee Number": 1008,
+        "Employee Master Data_Date of Birth": "1959-09-20",
+        "Employee Master Data_Date of Departure": "2024-06-12",
+        "Employee Master Data_Employee Name": "Amanda Jones MD"
+      },
+      {
+        "Employee Number": 1009,
+        "Employee Master Data_Date of Birth": "1993-11-29",
+        "Employee Master Data_Date of Departure": "2024-10-12",
+        "Employee Master Data_Employee Name": "Sean Martinez"
+      }
+    ]
+  },
+  {
+    "title": "Employee Departure Schedule",
+    "table": [
+      {
+        "Employee Number": 1011,
+        "Employee Master Data_Date of Birth": "1981-02-10",
+        "Employee Master Data_Date of Departure": "2024-06-18",
+        "Employee Master Data_Employee Name": "Debra Williams"
+      },
+      {
+        "Employee Number": 1018,
+        "Employee Master Data_Date of Birth": "1961-04-23",
+        "Employee Master Data_Date of Departure": "2024-09-22",
+        "Employee Master Data_Employee Name": "Kyle Webb"
+      },
+      {
+        "Employee Number": 1020,
+        "Employee Master Data_Date of Birth": "1976-12-05",
+        "Employee Master Data_Date of Departure": "2024-10-16",
+        "Employee Master Data_Employee Name": "Bill Bennett"
+      },
+      {
+        "Employee Number": 1021,
+        "Employee Master Data_Date of Birth": "1989-12-29",
+        "Employee Master Data_Date of Departure": "2024-11-03",
+        "Employee Master Data_Employee Name": "Zoe Perkins"
+      },
+      {
+        "Employee Number": 1026,
+        "Employee Master Data_Date of Birth": "1986-04-09",
+        "Employee Master Data_Date of Departure": "2024-07-22",
+        "Employee Master Data_Employee Name": "Brian Patterson"
+      },
+      {
+        "Employee Number": 1038,
+        "Employee Master Data_Date of Birth": "1990-05-20",
+        "Employee Master Data_Date of Departure": "2024-10-31",
+        "Employee Master Data_Employee Name": "Jared Phelps"
+      },
+      {
+        "Employee Number": 1039,
+        "Employee Master Data_Date of Birth": "1982-01-31",
+        "Employee Master Data_Date of Departure": "2025-01-24",
+        "Employee Master Data_Employee Name": "Jane Wilson"
+      },
+      {
+        "Employee Number": 1042,
+        "Employee Master Data_Date of Birth": "1968-10-11",
+        "Employee Master Data_Date of Departure": "2024-08-13",
+        "Employee Master Data_Employee Name": "Richard Hansen"
+      },
+      {
+        "Employee Number": 1051,
+        "Employee Master Data_Date of Birth": "1968-05-14",
+        "Employee Master Data_Date of Departure": "2024-08-23",
+        "Employee Master Data_Employee Name": "Andrew Gross"
+      },
+      {
+        "Employee Number": 1059,
+        "Employee Master Data_Date of Birth": "1993-01-29",
+        "Employee Master Data_Date of Departure": "2024-05-26",
+        "Employee Master Data_Employee Name": "Matthew Williams"
+      },
+      {
+        "Employee Number": 1060,
+        "Employee Master Data_Date of Birth": "1979-07-08",
+        "Employee Master Data_Date of Departure": "2025-02-28",
+        "Employee Master Data_Employee Name": "Jason Cochran"
+      },
+      {
+        "Employee Number": 1072,
+        "Employee Master Data_Date of Birth": "1959-09-24",
+        "Employee Master Data_Date of Departure": "2024-04-02",
+        "Employee Master Data_Employee Name": "Lance Cox"
+      }
+    ]
+  },
+  {
+    "title": "Departure Trends Visualization",
+    "table": [
+      {
+        "Employee Number": 1080,
+        "Employee Master Data_Date of Birth": "1970-05-09",
+        "Employee Master Data_Date of Departure": "2024-07-31",
+        "Employee Master Data_Employee Name": "Jessica Thompson"
+      },
+      {
+        "Employee Number": 1089,
+        "Employee Master Data_Date of Birth": "1983-11-14",
+        "Employee Master Data_Date of Departure": "2024-12-15",
+        "Employee Master Data_Employee Name": "Michael Rodriguez"
+      },
+      {
+        "Employee Number": 1095,
+        "Employee Master Data_Date of Birth": "1977-03-21",
+        "Employee Master Data_Date of Departure": "2024-09-30",
+        "Employee Master Data_Employee Name": "Robert Jackson"
+      },
+      {
+        "Employee Number": 1101,
+        "Employee Master Data_Date of Birth": "1990-08-02",
+        "Employee Master Data_Date of Departure": "2024-11-01",
+        "Employee Master Data_Employee Name": "Emily Chen"
+      }
+    ]
+  }
+]
